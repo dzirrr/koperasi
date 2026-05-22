@@ -18,6 +18,10 @@
                     <small><?= e(ucfirst($user['role_name'])); ?></small>
                 </span>
             </div>
+            <a class="btn btn-outline-primary btn-sm" href="<?= route_url('password'); ?>">
+                <i class="bi bi-shield-lock"></i>
+                <span>Password</span>
+            </a>
             <a class="btn btn-outline-danger btn-sm" href="<?= base_url('index.php?action=logout'); ?>">
                 <i class="bi bi-box-arrow-right"></i>
                 <span>Logout</span>

@@ -66,3 +66,15 @@ if (transactionChart && window.Chart) {
         },
     });
 }
+
+const realtimeSearch = document.querySelector('[data-realtime-search]');
+
+if (realtimeSearch) {
+    let searchTimer = null;
+    realtimeSearch.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+            realtimeSearch.form?.submit();
+        }, 500);
+    });
+}

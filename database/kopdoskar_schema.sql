@@ -41,6 +41,7 @@ CREATE TABLE members (
     position VARCHAR(100) NULL,
     address TEXT NULL,
     phone VARCHAR(30) NULL,
+    photo VARCHAR(255) NULL,
     joined_date DATE NOT NULL,
     status ENUM('active', 'inactive', 'suspended') NOT NULL DEFAULT 'active',
     created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,

@@ -6,6 +6,12 @@ File utama:
 database/kopdoskar_schema.sql
 ```
 
+Patch tambahan untuk database yang sudah pernah di-import sebelum fitur foto anggota:
+
+```text
+database/alter_members_add_photo.sql
+```
+
 Cara import di XAMPP:
 
 1. Jalankan Apache dan MySQL dari XAMPP Control Panel.
@@ -13,6 +19,8 @@ Cara import di XAMPP:
 3. Pilih tab `Import`.
 4. Pilih file `database/kopdoskar_schema.sql`.
 5. Klik `Import`.
+
+Jika database sudah ada dan hanya ingin menambahkan fitur foto anggota, import file `database/alter_members_add_photo.sql`.
 
 Database yang dibuat:
 

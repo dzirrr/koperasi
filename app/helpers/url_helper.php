@@ -9,6 +9,7 @@ function base_url(string $path = ''): string
 
 function route_url(string $page, array $params = []): string
 {
+    $params = array_filter($params, static fn ($value): bool => $value !== null && $value !== '');
     $query = array_merge(['page' => $page], $params);
 
     return base_url('index.php?' . http_build_query($query));
